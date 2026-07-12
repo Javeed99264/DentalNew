@@ -1,0 +1,6 @@
+{
+  "name": "Elite Neurocare & Orthodontic Centre",
+  "description": "Advanced neurology treatments by Dr. Rajib Dutta and modern orthodontics cosmetic smile design by Dr. Swatilekha Roy Sarkar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
